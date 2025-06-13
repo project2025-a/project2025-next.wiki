@@ -7,4 +7,4 @@
 **Spoteditor**는 사용자가 여러 장소를 선택하고, 이미지와 설명을 추가해 하나의 ‘로그’ 단위로 발행하는 SNS 기반 웹 어플리케이션입니다.
 
 ## 📖 개발 상세 내용
- - 01. API 명세서
+ - [01. API 명세서](https://github.com/project2025-a/project2025-next/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
