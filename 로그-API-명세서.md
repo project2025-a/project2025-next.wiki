@@ -11,7 +11,7 @@
 - SSR: `getLogs(params)`  
   - 태그: `cacheTags.logList(params)` 또는 `cacheTags.logListByUser(params)`
 - CSR: `useLogs(params)`  
-  - 쿼리 키: logKeys.list(params)` 또는 `logKeys.listByUser(params)`
+  - 쿼리 키: `logKeys.list(params)` 또는 `logKeys.listByUser(params)`
 
 ### Request Query
 
@@ -22,7 +22,6 @@
 | `pageSize`  | number | No       | 기본값: 12                      |
 | `sort`      | string | No       | `'latest'` 또는 `'popular'`     |
 
----
 
 ## [GET] `/api/logs/bookmark`
 
@@ -55,7 +54,7 @@
 
 - **SSR**: `getSearchLogs(params)`  
   - 태그: `cacheTags.searchList(params)`
-- **CSR**: `useSearchLogs()`  
+- **CSR**: `useSearchLogs(params)`  
   - 쿼리 키: `searchKeys.list(params)`
 
 ### Request Query
@@ -104,7 +103,7 @@
 
 - **SSR**
 ```ts
-log:bookmark:all
+globalTags.logBookmarkAll
 ```
 
 - **CSR**
@@ -123,7 +122,7 @@ logKeys.bookmarkStatus(...)
 
 - **SSR**
 ```ts
-log:bookmark:all
+globalTags.logBookmarkAll
 ```
 
 - **CSR**
@@ -135,56 +134,70 @@ logKeys.bookmarkStatus(...)
 
 - **설명**: 로그 생성 (썸네일/장소 이미지 업로드 포함)
 - **Method**: POST (클라이언트 → 서버 액션)
-- **인증**: ✅ 필요
+- **인증**: 필요
 - **Request**: `FormData`
 
 ### 🔄 캐시 무효화
 
-- SSR: 없음
-- CSR:
-  - `queryClient.removeQueries(logKeys.log)`
-  - `queryClient.removeQueries(searchKeys.all)`
-
----
+- **SSR**: 없음
+- **CSR**
+```ts
+logKeys.log,
+searchKeys.all
+```
 
 ## [DELETE] `/api/log/:id`
 
 - **설명**: 로그 삭제 및 스토리지/캐시 제거  
 - **Method**: DELETE (서버 액션 내부에서 실행됨)
-- **인증**: ✅ 필요
+- **인증**: 필요
 
-### 🔄 캐시 무효화
+### 캐시 무효화
 
-- SSR:
-  - `revalidateTag(globalTags.logAll)`
-  - `revalidateTag(globalTags.logListAll)`
-  - `revalidateTag(globalTags.logBookmarkAll)`
-  - `revalidateTag(globalTags.placeListAll)`
-  - `revalidateTag(globalTags.searchAll)`
-- CSR:
-  - `queryClient.removeQueries(logKeys.log)`
-  - `queryClient.removeQueries(placeKeys.place)`
-  - `queryClient.removeQueries(searchKeys.all)`
+- **SSR**
+```ts
+globalTags.logAll,
+globalTags.logListAll,
+globalTags.logBookmarkAll,
+globalTags.placeListAll,
+globalTags.searchAll
+```
 
----
+ - **CSR**
+```ts
+logKeys.all,
+placeKeys.all,
+searchKeys.all
+```
 
 ## [PUT] `/api/log/:id`
 
 - **설명**: 로그 수정  
 - **Method**: PUT
-- **인증**: ✅ 필요
+- **인증**: 필요
 - **Request**: `FormData`
 
-### 🔄 캐시 무효화
+### 캐시 무효화
 
-- CSR:
-  - `queryClient.removeQueries(logKeys.log)`
-  - `queryClient.removeQueries(placeKeys.place)`
-  - `queryClient.removeQueries(searchKeys.all)`
+ - **SSR**
+```ts
+globalTags.logAll,
+globalTags.logBookmarkAll,
+globalTags.logListAll,
+globalTags.placeAll,
+globalTags.placeBookmarkAll,
+globalTags.placeListAll,
+globalTags.searchAll,
+```
 
----
+- **CSR**
+```ts
+logKeys.all,
+placeKeys.all,
+searchKeys.all
+```
 
-## 🛠 관련 React Query 훅
+## 관련 탠스택 쿼리 훅
 
 | 훅 이름                   | 설명                          |
 |---------------------------|-------------------------------|
@@ -195,12 +208,3 @@ logKeys.bookmarkStatus(...)
 | `useLogCreateMutation()`  | 로그 생성                    |
 | `useLogDeleteMutation()`  | 로그 삭제                    |
 | `useLogEditMutation()`    | 로그 수정                    |
-
----
-
-## 🧠 참고
-
-- 모든 API 응답은 `ApiResponse<T>` 형식 (공통 응답 형식 참조)
-- SSR 태그는 `cacheTags.logList`, `cacheTags.searchList` 등으로 관리됨
-- CSR 쿼리 키는 `logKeys.xxx` 또는 `searchKeys.xxx`로 관리됨
-- bookmark, delete 등은 `globalTags` 를 통해 전역 무효화 수행
