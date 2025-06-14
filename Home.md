@@ -12,4 +12,4 @@
    - [유저 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9C%A0%EC%A0%80-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [로그 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EB%A1%9C%EA%B7%B8-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [장소 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9E%A5%EC%86%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
-   - [팔로우 API 명세서]()
+   - [팔로우 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
