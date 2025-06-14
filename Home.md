@@ -10,6 +10,6 @@
  - **API 문서**
    - [공통 응답 형식](https://github.com/project2025-a/project2025-next/wiki/%EA%B3%B5%ED%86%B5-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D)
    - [유저 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9C%A0%EC%A0%80-API-%EB%AA%85%EC%84%B8%EC%84%9C)
-   - [로그 API 명세서]()
+   - [로그 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EB%A1%9C%EA%B7%B8-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [장소 API 명세서]()
    - [팔로우 API 명세서]()
