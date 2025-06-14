@@ -9,7 +9,7 @@
 ### Request Query
 
 | Name     | Type   | Required | Description |
-| -------- | ------ | -------- | ----------- |
+| -------- | ------ | :--------: | ----------- |
 | `userId` | string | Yes      | 대상 유저의 ID   |
 
 ### Response
@@ -35,7 +35,7 @@ interface FollowResponse {
 ### Request Query
 
 | Name     | Type   | Required | Description  |
-| -------- | ------ | -------- | ------------ |
+| -------- | ------ | :--------: | ------------ |
 | `userId` | string | Yes      | 팔로우 대상 유저 ID |
 
 ### 캐시 무효화
@@ -60,7 +60,7 @@ userKeys.me()
 ### Request Query
 
 | Name     | Type   | Required | Description   |
-| -------- | ------ | -------- | ------------- |
+| -------- | ------ | :--------: | ------------- |
 | `userId` | string | Yes      | 언팔로우 대상 유저 ID |
 
 ### 캐시 무효화
@@ -84,7 +84,7 @@ userKeys.me()
 ### Request Query
 
 | Name          | Type   | Required | Default | Description |
-| ------------- | ------ | -------- | ------- | ----------- |
+| :-------------: | ------ | :--------: | :-------: | ----------- |
 | `userId`      | string | Yes      |         | 대상 유저 ID    |
 | `currentPage` | number | No       | 1       | 현재 페이지 번호   |
 | `pageSize`    | number | No       | 10      | 페이지 당 항목 수  |
@@ -116,7 +116,7 @@ type FollowersResponse = ApiResponse<Follower[]>;
 ### Request Query
 
 | Name          | Type   | Required | Default | Description |
-| ------------- | ------ | -------- | ------- | ----------- |
+| :-------------: | ------ | :--------: | :-------: | ----------- |
 | `userId`      | string | Yes      |         | 대상 유저 ID    |
 | `currentPage` | number | No       | 1       | 현재 페이지 번호   |
 | `pageSize`    | number | No       | 10      | 페이지 당 항목 수  |
