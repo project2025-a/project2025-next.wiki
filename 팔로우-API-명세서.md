@@ -50,7 +50,6 @@ userKeys.me()
 
 * **Hook**: `useFollowMutation()`
 
----
 
 ## [DELETE] /api/follow
 
@@ -75,8 +74,6 @@ userKeys.me()
 ### CSR
 
 * **Hook**: `useFollowMutation()`
-
----
 
 ## [GET] /api/followers
 
@@ -110,8 +107,6 @@ type FollowersResponse = ApiResponse<Follower[]>;
 * **Query Key**: `followKeys.followerList({ ...params })`
 * **Pagination**: `useInfiniteQuery` 사용
 
----
-
 ## [GET] `/api/followings`
 
 * **설명**: 특정 유저가 팔로우한 사람 목록 (팔로잉)
@@ -143,8 +138,6 @@ type FollowingsResponse = ApiResponse<Following[]>;
 * **Hook**: `useFollowings({ userId })`
 * **Query Key**: `followKeys.followingList({ ...params })`
 * **Pagination**: `useInfiniteQuery` 사용
-
----
 
 ## 관련 React Query 훅 요약
 
