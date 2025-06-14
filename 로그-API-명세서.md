@@ -137,7 +137,7 @@ logKeys.bookmarkStatus(...)
 - **인증**: 필요
 - **Request**: `FormData`
 
-### 🔄 캐시 무효화
+### 캐시 무효화
 
 - **SSR**: 없음
 - **CSR**
