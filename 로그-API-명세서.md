@@ -139,10 +139,16 @@ logKeys.bookmarkStatus(...)
 
 ### 캐시 무효화
 
-- **SSR**: 없음
+- **SSR**
+```ts
+globalTags.logAll,
+globalTags.logListAll,
+globalTags.searchAll
+```
+
 - **CSR**
 ```ts
-logKeys.log,
+logKeys.all,
 searchKeys.all
 ```
 
