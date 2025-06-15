@@ -15,7 +15,7 @@
  - [드롭박스 오픈 시 테두리 깜빡이는 현상](https://github.com/project2025-a/project2025-next/wiki/%EB%93%9C%EB%A1%AD%EB%B0%95%EC%8A%A4-%EC%98%A4%ED%94%88-%EC%8B%9C-%ED%85%8C%EB%91%90%EB%A6%AC-%EA%B9%9C%EB%B9%A1%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81)
  - [이미지 업로드 최적화 트러블슈팅(react-image-file-resizer -> browser-image-compression)](https://nayah.tistory.com/190)
  - [react-hook-form 개선기 (Next.js 마이그레이션)](https://nayah.tistory.com/195)
- - [supabase storage이미지 업로드 트러블슈팅 : 서버 액션에서 Signed URL로 전환하며 겪은 문제와 해결
+ - [supabase storage 이미지 업로드 : 서버 액션에서 Signed URL로 전환하며 겪은 문제와 해결
 ](https://nayah.tistory.com/196)
  - [Supabase Storage 단일/중첩 폴더 이미지 삭제 로직 및 구현 방법
 ](https://nayah.tistory.com/197)
