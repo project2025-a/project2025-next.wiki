@@ -7,7 +7,7 @@
  - [장소 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9E%A5%EC%86%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
  - [팔로우 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
-### 📊 데이터 구조 & ERD
+### 데이터 구조 & ERD
  - [Spoteditor ERD 설계도](https://github.com/project2025-a/project2025-next/wiki/ERD-%EC%84%A4%EA%B3%84%EB%8F%84-(Spoteditor))
 
 <br/>
