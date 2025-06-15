@@ -13,10 +13,10 @@
 ## 🛠 트러블슈팅 & 개발기록
  - [프로필페이지 이미지 업로드 속도개선](https://github.com/project2025-a/project2025-next/wiki/%ED%94%84%EB%A1%9C%ED%95%84%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%86%8D%EB%8F%84%EA%B0%9C%EC%84%A0)
  - [드롭박스 오픈 시 테두리 깜빡이는 현상](https://github.com/project2025-a/project2025-next/wiki/%EB%93%9C%EB%A1%AD%EB%B0%95%EC%8A%A4-%EC%98%A4%ED%94%88-%EC%8B%9C-%ED%85%8C%EB%91%90%EB%A6%AC-%EA%B9%9C%EB%B9%A1%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81)
- - [Next.js 마이그레이션을 진행하며 react-hook-form 개선기](https://nayah.tistory.com/195)
+ - [react-hook-form 개선기 (Next.js 마이그레이션)](https://nayah.tistory.com/195)
  - [supabase storage이미지 업로드 트러블슈팅 : 서버 액션에서 Signed URL로 전환하며 겪은 문제와 해결
 ](https://nayah.tistory.com/196)
  - [Supabase Storage 단일/중첩 폴더 이미지 삭제 로직 및 구현 방법
 ](https://nayah.tistory.com/197)
- - [중첩 객체를 FormData로 변환하고, 복원하는 유틸함수 작성기
+ - [중첩 객체 ↔ FormData 유틸 함수 제작기
 ](https://nayah.tistory.com/198)
