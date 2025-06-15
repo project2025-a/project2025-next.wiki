@@ -1,19 +1,22 @@
-## Spoteditor
-**계획된 일정, 완벽한 하루**  
-
-낯선 곳을 여행할 때마다 맛집, 액티비티, 주변 명소를 찾느라 한참을 검색하곤 했어요.  
-만약 이 도시를 잘 아는 친구가 **내 코스를 계획해준다면?**  
-
-**Spoteditor**는 사용자가 여러 장소를 선택하고, 이미지와 설명을 추가해 하나의 ‘로그’ 단위로 발행하는 SNS 기반 웹 어플리케이션입니다.
+# Spoteditor Wiki
 
 ## 📖 개발 상세 내용
- - **API 문서**
+### API 문서
    - [공통 응답 형식](https://github.com/project2025-a/project2025-next/wiki/%EA%B3%B5%ED%86%B5-%EC%9D%91%EB%8B%B5-%ED%98%95%EC%8B%9D)
    - [유저 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9C%A0%EC%A0%80-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [로그 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EB%A1%9C%EA%B7%B8-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [장소 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9E%A5%EC%86%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [팔로우 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
-## 🛠 트러블 슈팅
+<br/>
+
+## 🛠 트러블슈팅 & 개발기록
  - [프로필페이지 이미지 업로드 속도개선](https://github.com/project2025-a/project2025-next/wiki/%ED%94%84%EB%A1%9C%ED%95%84%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%86%8D%EB%8F%84%EA%B0%9C%EC%84%A0)
  - [드롭박스 오픈 시 테두리 깜빡이는 현상](https://github.com/project2025-a/project2025-next/wiki/%EB%93%9C%EB%A1%AD%EB%B0%95%EC%8A%A4-%EC%98%A4%ED%94%88-%EC%8B%9C-%ED%85%8C%EB%91%90%EB%A6%AC-%EA%B9%9C%EB%B9%A1%EC%9D%B4%EB%8A%94-%ED%98%84%EC%83%81)
+ - [Next.js 마이그레이션을 진행하며 react-hook-form 개선기](https://nayah.tistory.com/195)
+ - [supabase storage이미지 업로드 트러블슈팅 : 서버 액션에서 Signed URL로 전환하며 겪은 문제와 해결
+](https://nayah.tistory.com/196)
+ - [Supabase Storage 단일/중첩 폴더 이미지 삭제 로직 및 구현 방법
+](https://nayah.tistory.com/197)
+ - [중첩 객체를 FormData로 변환하고, 복원하는 유틸함수 작성기
+](https://nayah.tistory.com/198)
