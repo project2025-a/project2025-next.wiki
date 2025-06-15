@@ -13,3 +13,6 @@
    - [로그 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EB%A1%9C%EA%B7%B8-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [장소 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%EC%9E%A5%EC%86%8C-API-%EB%AA%85%EC%84%B8%EC%84%9C)
    - [팔로우 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+
+## 🛠 트러블 슈팅
+ - [프로필페이지 이미지 업로드 속도개선](https://github.com/project2025-a/project2025-next/wiki/%ED%94%84%EB%A1%9C%ED%95%84%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%97%85%EB%A1%9C%EB%93%9C-%EC%86%8D%EB%8F%84%EA%B0%9C%EC%84%A0)
