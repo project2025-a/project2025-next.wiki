@@ -1,7 +1,6 @@
 ## 개요
 
 이 문서는 **Spoteditor 프로젝트의 데이터베이스 구조**를 보여주는 ERD입니다.  
-Supabase 콘솔에서 추출한 실제 구조를 기반으로 하며, Prisma 스키마와 일치합니다.  
 - 인증 데이터: `auth` 스키마 (예: `auth_users`)
 - 실제 앱 데이터: `public` 스키마 (예: `log`, `place`, `public_users` 등)
 
