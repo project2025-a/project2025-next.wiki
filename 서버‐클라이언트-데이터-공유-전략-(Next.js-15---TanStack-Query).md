@@ -74,7 +74,7 @@ return (
 ```
 
 ```ts
-// 클라이언트 컴포넌트 (ClientLogLis)
+// 클라이언트 컴포넌트 (ClientLogList)
 const { data } = useQuery({
   queryKey: ['logs'],
   queryFn: () => fetch('/api/logs').then((res) => res.json()), // fallback
