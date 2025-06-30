@@ -6,7 +6,7 @@
 
 ## ERD 전체 구조
 
-<img width="700" alt="ERD" src="https://github.com/user-attachments/assets/dd1a5429-3bce-445c-b0d8-6074385b77cb" />
+<img width="1000" alt="ERD" src="https://github.com/user-attachments/assets/dd1a5429-3bce-445c-b0d8-6074385b77cb" />
 
 ## 주요 테이블 설명
 
