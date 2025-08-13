@@ -64,7 +64,7 @@ const useUser = () =>
 // 서버 컴포넌트
 await queryClient.prefetchQuery({
   queryKey: ['logs'],
-  queryFn: () => getLogs(), // 서버 캐시 함수
+  queryFn: () => fetchLogs(), // 데이터를 fetch하는 서버 모듈 함수
 });
 
 return (
@@ -96,7 +96,7 @@ const { data } = useQuery({
 
  - CSR + SSR 동기화 필요 시 removeQueries와 revalidateTag를 동시에 사용
 
-## 예시
+### 예시
 ```ts
 // 글 작성 후 SSR + CSR 동기화
 await createLogs();
