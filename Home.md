@@ -1,4 +1,4 @@
-# Spoteditor Wiki
+# Placesurf Wiki
 ## 📖 개발 상세 내용
 ### API 문서
  - [📘 API 공통 응답 형식](https://github.com/project2025-a/project2025-next/wiki/%F0%9F%93%98-API-%EA%B3%B5%ED%86%B5-%EC%9D%91%EB%8B%B5-%EA%B7%9C%EC%B9%99)
@@ -8,7 +8,7 @@
  - [팔로우 API 명세서](https://github.com/project2025-a/project2025-next/wiki/%ED%8C%94%EB%A1%9C%EC%9A%B0-API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ### 데이터 구조 & ERD
- - [Spoteditor ERD 설계도](https://github.com/project2025-a/project2025-next/wiki/ERD-%EC%84%A4%EA%B3%84%EB%8F%84-(Spoteditor))
+ - [Placesurf ERD 설계도](https://github.com/project2025-a/project2025-next/wiki/ERD-%EC%84%A4%EA%B3%84%EB%8F%84-(Placesurf))
 
 <br/>
 
