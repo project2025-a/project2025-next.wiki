@@ -1,6 +1,6 @@
 ## 개요
 
-이 문서는 **Spoteditor 프로젝트의 데이터베이스 구조**를 보여주는 ERD입니다.
+이 문서는 **[Placesurf](https://www.placesurf.xyz/)프로젝트의 데이터베이스 구조**를 보여주는 ERD입니다.
 
 * 인증 데이터: `auth` 스키마 (예: `auth_users`)
 * 실제 앱 데이터(한국어): `public` 스키마
